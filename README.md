@@ -1,2 +1,2 @@
 # HR-Power-BI-Dashboard
-HR analytics project using Python and Power BI.
+An HR analytics project combining Python and Power BI to investigate the key factors influencing employee turnover. A logistic regression model was trained using Quit Company as the binary target variable to identify the most influential factors associated with employees' decisions to leave. The top five factors were then visualized in an interactive Power BI dashboard to support data-driven HR insights and decision-making.
